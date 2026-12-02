@@ -1,0 +1,268 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		MA000000000000000000000F /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000001 /* APIClient.swift */; };
+		MA0000000000000000000010 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000002 /* Config.swift */; };
+		MA0000000000000000000011 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000003 /* Models.swift */; };
+		MA0000000000000000000012 /* MechanicAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000004 /* MechanicAppApp.swift */; };
+		MA0000000000000000000013 /* JobStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000005 /* JobStore.swift */; };
+		MA0000000000000000000014 /* ELM327Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000006 /* ELM327Client.swift */; };
+		MA0000000000000000000015 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000007 /* CameraPicker.swift */; };
+		MA0000000000000000000016 /* AskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000008 /* AskView.swift */; };
+		MA0000000000000000000017 /* OBDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA0000000000000000000009 /* OBDView.swift */; };
+		MA0000000000000000000018 /* MyJobsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA000000000000000000000A /* MyJobsView.swift */; };
+		MA0000000000000000000019 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA000000000000000000000B /* RootView.swift */; };
+		MA000000000000000000002B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MA000000000000000000002A /* HomeView.swift */; };
+		MA000000000000000000001A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = MA000000000000000000000C /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		MA0000000000000000000001 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		MA0000000000000000000002 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		MA0000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		MA0000000000000000000004 /* MechanicAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MechanicAppApp.swift; sourceTree = "<group>"; };
+		MA0000000000000000000005 /* JobStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobStore.swift; sourceTree = "<group>"; };
+		MA0000000000000000000006 /* ELM327Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ELM327Client.swift; sourceTree = "<group>"; };
+		MA0000000000000000000007 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		MA0000000000000000000008 /* AskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskView.swift; sourceTree = "<group>"; };
+		MA0000000000000000000009 /* OBDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OBDView.swift; sourceTree = "<group>"; };
+		MA000000000000000000000A /* MyJobsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyJobsView.swift; sourceTree = "<group>"; };
+		MA000000000000000000000B /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		MA000000000000000000002A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		MA000000000000000000000C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		MA000000000000000000000D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		MA000000000000000000000E /* MechanicApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = MechanicApp.app; path = MechanicApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		MA0000000000000000000020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		MA000000000000000000001B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				MA0000000000000000000008 /* AskView.swift */,
+				MA0000000000000000000009 /* OBDView.swift */,
+				MA000000000000000000000A /* MyJobsView.swift */,
+				MA000000000000000000000B /* RootView.swift */,
+				MA000000000000000000002A /* HomeView.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		MA000000000000000000001C /* MechanicApp */ = {
+			isa = PBXGroup;
+			children = (
+				MA0000000000000000000001 /* APIClient.swift */,
+				MA0000000000000000000002 /* Config.swift */,
+				MA0000000000000000000003 /* Models.swift */,
+				MA0000000000000000000004 /* MechanicAppApp.swift */,
+				MA0000000000000000000005 /* JobStore.swift */,
+				MA0000000000000000000006 /* ELM327Client.swift */,
+				MA0000000000000000000007 /* CameraPicker.swift */,
+				MA000000000000000000001B /* Views */,
+				MA000000000000000000000C /* Assets.xcassets */,
+				MA000000000000000000000D /* Info.plist */,
+			);
+			name = MechanicApp;
+			path = MechanicApp;
+			sourceTree = "<group>";
+		};
+		MA000000000000000000001D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				MA000000000000000000000E /* MechanicApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		MA000000000000000000001E = {
+			isa = PBXGroup;
+			children = (
+				MA000000000000000000001C /* MechanicApp */,
+				MA000000000000000000001D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		MA0000000000000000000028 /* MechanicApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = MA0000000000000000000027 /* Build configuration list for PBXNativeTarget "MechanicApp" */;
+			buildPhases = (
+				MA000000000000000000001F /* Sources */,
+				MA0000000000000000000020 /* Frameworks */,
+				MA0000000000000000000021 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MechanicApp;
+			productName = MechanicApp;
+			productReference = MA000000000000000000000E /* MechanicApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		MA0000000000000000000029 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					MA0000000000000000000028 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = MA0000000000000000000024 /* Build configuration list for PBXProject "MechanicApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = MA000000000000000000001E;
+			productRefGroup = MA000000000000000000001D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				MA0000000000000000000028 /* MechanicApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		MA0000000000000000000021 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				MA000000000000000000001A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		MA000000000000000000001F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				MA000000000000000000000F /* APIClient.swift in Sources */,
+				MA0000000000000000000010 /* Config.swift in Sources */,
+				MA0000000000000000000011 /* Models.swift in Sources */,
+				MA0000000000000000000012 /* MechanicAppApp.swift in Sources */,
+				MA0000000000000000000013 /* JobStore.swift in Sources */,
+				MA0000000000000000000014 /* ELM327Client.swift in Sources */,
+				MA0000000000000000000015 /* CameraPicker.swift in Sources */,
+				MA0000000000000000000016 /* AskView.swift in Sources */,
+				MA0000000000000000000017 /* OBDView.swift in Sources */,
+				MA0000000000000000000018 /* MyJobsView.swift in Sources */,
+				MA0000000000000000000019 /* RootView.swift in Sources */,
+				MA000000000000000000002B /* HomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		MA0000000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		MA0000000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		MA0000000000000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = MXN46SW94M;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MechanicApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.creationsbydaniel.mechanicapp;
+				PRODUCT_NAME = MechanicApp;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		MA0000000000000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = MXN46SW94M;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MechanicApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.creationsbydaniel.mechanicapp;
+				PRODUCT_NAME = MechanicApp;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		MA0000000000000000000024 /* Build configuration list for PBXProject "MechanicApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				MA0000000000000000000022 /* Debug */,
+				MA0000000000000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		MA0000000000000000000027 /* Build configuration list for PBXNativeTarget "MechanicApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				MA0000000000000000000025 /* Debug */,
+				MA0000000000000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = MA0000000000000000000029 /* Project object */;
+}
